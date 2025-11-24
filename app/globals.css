@@ -1,12 +1,12 @@
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #000000;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #b0aeae;
+    --foreground: #0a0a0a;
   }
 }
 
@@ -40,3 +40,23 @@ a {
     color-scheme: dark;
   }
 }
+
+/* For Contact Section Start */
+#contact{
+  background: url(/images/map.jpg);
+  background-size: cover;       
+  background-repeat: no-repeat;  
+  background-position: center; 
+}
+/* For Contact Section End */
+
+/* For Footer Start */
+#footer ul li a{
+  color: #262626;
+  font-weight: 500;
+  text-decoration: none;
+}
+#footer ul li a:hover {
+  text-decoration: underline;
+}
+/* For Footer end */
